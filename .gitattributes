@@ -1,0 +1,3 @@
+# Store every file byte-for-byte (no line-ending conversion), so the
+# Gerbers and drill file stay identical to the FreeDFM-checked set.
+* -text

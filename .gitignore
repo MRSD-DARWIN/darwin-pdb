@@ -1,0 +1,14 @@
+# EAGLE / Fusion 360 Electronics backups and locks
+*.b#?
+*.s#?
+*.l#?
+*.lck
+*.bak
+
+# Archives (the submitted zip is built from the files in this repo)
+*.zip
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
