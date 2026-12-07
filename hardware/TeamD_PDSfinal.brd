@@ -3043,14 +3043,14 @@ design rules under a new name.</description>
 <element name="F2" library="team_d" package="0466SERIES_LTF" value="0466003.NR 3 A" base_value="0466003.NR 3 A" x="182" y="40.5" smashed="yes">
 <attribute name="COPYRIGHT" value="Copyright (C) 2026 Ultra Librarian. All rights reserved." x="212.48" y="-143.65" size="1.778" layer="27" display="off"/>
 <attribute name="MANUFACTURER_NAME" value="Littelfuse Inc" x="212.48" y="-143.65" size="1.778" layer="27" display="off"/>
-<attribute name="MANUFACTURER_PART_NUMBER" value="0466001.NR" x="212.48" y="-143.65" size="1.778" layer="27" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="0466003.NR" x="212.48" y="-143.65" size="1.778" layer="27" display="off"/>
 <attribute name="NAME" x="182" y="41.576" size="1" layer="25" font="vector" ratio="15" align="bottom-center"/>
 <attribute name="VALUE" x="180.2712" y="39.865" size="1.27" layer="27" ratio="6"/>
 </element>
 <element name="F3" library="team_d" package="0466SERIES_LTF" value="0466003.NR 3 A" base_value="0466003.NR 3 A" x="170" y="51.5" smashed="yes" rot="R270">
 <attribute name="COPYRIGHT" value="Copyright (C) 2026 Ultra Librarian. All rights reserved." x="-14.15" y="-15.81" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="MANUFACTURER_NAME" value="Littelfuse Inc" x="-14.15" y="-15.81" size="1.778" layer="27" rot="R270" display="off"/>
-<attribute name="MANUFACTURER_PART_NUMBER" value="0466001.NR" x="-14.15" y="-15.81" size="1.778" layer="27" rot="R270" display="off"/>
+<attribute name="MANUFACTURER_PART_NUMBER" value="0466003.NR" x="-14.15" y="-15.81" size="1.778" layer="27" rot="R270" display="off"/>
 <attribute name="NAME" x="170" y="53.901" size="1" layer="25" font="vector" ratio="15" align="bottom-center"/>
 <attribute name="VALUE" x="169.365" y="53.2288" size="1.27" layer="27" ratio="6" rot="R270"/>
 </element>

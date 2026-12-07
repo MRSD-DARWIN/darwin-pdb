@@ -11693,7 +11693,9 @@ tDocu marks the spring arms
 <part name="SUPPLY107" library="team_d" deviceset="GND" device=""/>
 <part name="SUPPLY108" library="team_d" deviceset="GND" device=""/>
 <part name="SUPPLY109" library="team_d" deviceset="GND" device=""/>
-<part name="F1" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="0466005.NR 5 A fast"/>
+<part name="F1" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="0466005.NR 5 A fast">
+<attribute name="MANUFACTURER_PART_NUMBER" value="0466005.NR"/>
+</part>
 <part name="J12" library="SparkFun-Connectors" library_urn="urn:adsk.wipprod:fs.file:vf.C9Aq7wbVRCOJPTU5Ee8oSA" deviceset="CONN_02" device="3.5MM" value="E-stop button, channel 1 (NC)"/>
 <part name="R58" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="100k"/>
 <part name="R59" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="27k"/>
@@ -11712,7 +11714,9 @@ tDocu marks the spring arms
 <part name="R65" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="4.7k"/>
 <part name="LED12" library="SparkFun-LED" library_urn="urn:adsk.wipprod:fs.file:vf.qiKvL8ehRc69sYGgwVmgLg" deviceset="LED-GREEN" device="0805-PG" value="Arm closed"/>
 <part name="Q9" library="SparkFun-DiscreteSemi" library_urn="urn:adsk.wipprod:fs.file:vf.c_HZVjAtSEW6Pom7jWvCPg" deviceset="MOSFET_PCH" device="-MCU20P10" value="MCU20P10"/>
-<part name="F2" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="0466003.NR 3 A"/>
+<part name="F2" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="0466003.NR 3 A">
+<attribute name="MANUFACTURER_PART_NUMBER" value="0466003.NR"/>
+</part>
 <part name="J15" library="SparkFun-Connectors" library_urn="urn:adsk.wipprod:fs.file:vf.C9Aq7wbVRCOJPTU5Ee8oSA" deviceset="CONN_02" device="3.5MM" value="Precharge drv: resistor / load sense"/>
 <part name="R66" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="100k"/>
 <part name="R67" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="27k"/>
@@ -11735,7 +11739,9 @@ tDocu marks the spring arms
 <part name="R76" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="100R"/>
 <part name="R77" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="100k"/>
 <part name="J17" library="SparkFun-Connectors" library_urn="urn:adsk.wipprod:fs.file:vf.C9Aq7wbVRCOJPTU5Ee8oSA" deviceset="CONN_03" device="SCREW" value="Arm sense / precharge feed"/>
-<part name="F3" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="0466003.NR 3 A"/>
+<part name="F3" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="0466003.NR 3 A">
+<attribute name="MANUFACTURER_PART_NUMBER" value="0466003.NR"/>
+</part>
 <part name="D9" library="team_d" deviceset="SMBJ30A" device="ZDO_DO-214AA_LTF" value="SMBJ30A"/>
 <part name="R78" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="1k"/>
 <part name="C46" library="SparkFun-Capacitors" library_urn="urn:adsk.wipprod:fs.file:vf.juM6KBwBRbinFtSW269ktg" deviceset="CAP" device="-0805" value="100nF 50V"/>
