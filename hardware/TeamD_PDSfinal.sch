@@ -11693,7 +11693,7 @@ tDocu marks the spring arms
 <part name="SUPPLY107" library="team_d" deviceset="GND" device=""/>
 <part name="SUPPLY108" library="team_d" deviceset="GND" device=""/>
 <part name="SUPPLY109" library="team_d" deviceset="GND" device=""/>
-<part name="F1" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="5A slow-blow"/>
+<part name="F1" library="team_d" deviceset="0466001.NR" device="0466SERIES_LTF" value="0466005.NR 5 A fast"/>
 <part name="J12" library="SparkFun-Connectors" library_urn="urn:adsk.wipprod:fs.file:vf.C9Aq7wbVRCOJPTU5Ee8oSA" deviceset="CONN_02" device="3.5MM" value="E-stop button, channel 1 (NC)"/>
 <part name="R58" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="100k"/>
 <part name="R59" library="SparkFun-Resistors" library_urn="urn:adsk.wipprod:fs.file:vf.2bXKDl-BSFav9LrLbcsUHA" deviceset="RESISTOR" device="0805" value="27k"/>
