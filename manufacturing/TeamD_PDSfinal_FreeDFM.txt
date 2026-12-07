@@ -1,0 +1,25 @@
+﻿TeamD PDS final - FreeDFM results
+=================================
+Gerber set: TeamD_PDSfinal_m.cmp (top copper), .sol (bottom copper), .plc (top silk), .pls (bottom silk),
+.stc (top mask), .sts (bottom mask), .drd (Excellon drill), .dim (board outline).
+Board: 2 layers, FR4, 0.062", 1 oz outer, 200 x 100 mm (7.874" x 3.937"), mask + silk both sides.
+
+Final submission (Rev A, regenerated 2026-12-07): FreeDFM quote # 6379978, uploaded 12/7/2026
+  FreeDFM report link(s):
+  DFM results: https://freedfm.com/freedfm/0039618606379978/results/summary2.htm
+  Plots:       https://freedfm.com/freedfm/0039618606379978/results/plots.htm
+  PDF:         https://freedfm.com/freedfm/0039618606379978/FreeDFM-v2.0/freeDFM.pdf
+  Result: no spacing, annular-ring or drill violations. Only item: 98 "possible missing soldermask
+  clearance" = the 49 vias with 0.6 mm drill, which are tented on purpose (under the 32 mil
+  via-stop limit), reported once per side. Not a defect.
+
+Earlier check (superseded), FreeDFM quote # 6379808, 2026-12-06:
+  https://freedfm.com/freedfm/0039618606379808/results/summary2.htm
+  Found: 1 pad-to-copper spacing (0.008 mm at J12 pin 1) and 98 "missing soldermask clearance"
+  (= the 49 intentionally tented 0.6 mm vias, counted once per side). The spacing flag led to a
+  full re-check of all square and large-drill pads; the copper was corrected and the Gerbers
+  regenerated before the final submission above.
+
+gerber-viewer.com check (2026-12-06, repeated 2026-12-07 on the final Gerbers): all 8 files recognised and rendered. Top/bottom copper,
+silk (outline, labels, polarity marks, title) and drill all align with the 200 x 100 mm outline;
+bottom GND pour and 4 corner mounting holes visible.
