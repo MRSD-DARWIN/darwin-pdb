@@ -202,6 +202,7 @@
 <wire x1="-.555" y1=".6593" x2="-.555" y2="1.8531" width=".1524" layer="51" curve="-180" />
 <text x="-1.7288" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Value</text>
 <text x="-3.2712" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Name</text>
+<circle x="-3.8" y="2.65" radius="0.15" width="0.3" layer="21"/>
 </package>
 <package name="D0008A_M">
 <smd name="1" x="-2.825" y="1.905" dx="1.65" dy=".65" layer="1" roundness="100" rot="R180" stop="yes" cream="yes" />
@@ -2019,6 +2020,7 @@
 </polygon>
 <text x="-1.7288" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Value</text>
 <text x="-3.2712" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Name</text>
+<circle x="-3.55" y="3" radius="0.15" width="0.3" layer="21"/>
 </package>
 <package name="DDA0008J_NV">
 <smd name="1" x="-2.7" y="1.905" dx=".6" dy="1.55" layer="1" roundness="0" rot="R90" stop="yes" cream="yes" />
@@ -2181,6 +2183,7 @@
 </polygon>
 <text x="-3.2712" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Name</text>
 <text x="-1.7288" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Value</text>
+<wire x1="-3.45" y1="-1.4" x2="-3.45" y2="1.4" width="0.25" layer="21"/>
 </package>
 <package name="ZDO_DO-214AA_LTF-M">
 <smd name="1" x="-2.257" y="0" dx="2.174" dy="2.2344" layer="1" roundness="0" rot="R0" stop="yes" cream="yes" />
@@ -2472,6 +2475,7 @@
 </polygon>
 <text x="-3.2712" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Name</text>
 <text x="-1.7288" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Value</text>
+<wire x1="-3.45" y1="-1.4" x2="-3.45" y2="1.4" width="0.25" layer="21"/>
 </package>
 <package name="DO-214AA(SMB_J-BEND)_LTF-M">
 <smd name="1" x="-2.257" y="0" dx="2.174" dy="2.2344" layer="1" roundness="0" rot="R0" stop="yes" cream="yes" />
@@ -3550,6 +3554,7 @@
 <text x="-3.2712" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Name</text>
 <text x="-1.7288" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Value</text>
 <smd name="9" x=".65" y="0" dx="3.7592" dy="4.4196" layer="1" roundness="0" rot="R0" stop="no" cream="no" />
+<circle x="-3.7" y="2.2" radius="0.15" width="0.3" layer="21"/>
 </package>
 <package name="RPW0010A-MFG">
 <smd name="1" x="-0.9" y="0.875" dx=".6" dy=".65" layer="1" roundness="0" rot="R0" stop="yes" cream="no" />
@@ -3716,6 +3721,7 @@
 </polygon>
 <text x="-1.7288" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Value</text>
 <text x="-3.2712" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Name</text>
+<circle x="-1.6" y="1.5" radius="0.12" width="0.25" layer="21"/>
 </package>
 <package name="0466Series_LTF">
 <smd name="1" x="-1.7395" y="0" dx=".7229" dy="1.551" layer="1" roundness="0" rot="R0" stop="yes" cream="yes" />
@@ -4318,8 +4324,8 @@
 <wire x1="-.381" y1="1.905" x2=".381" y2="1.905" width=".508" layer="51" curve="-180" />
 <wire x1="-5.671" y1="0" x2="-6.433" y2="0" width=".508" layer="22" curve="-180" />
 <wire x1="-6.433" y1="0" x2="-5.671" y2="0" width=".508" layer="22" curve="-180" />
-<wire x1="-3.15" y1="-6.5461" x2="-3.15" y2="-5.4539" width=".6096" layer="20" /> 
-<wire x1="10.35" y1="-6.5461" x2="10.35" y2="-5.4539" width=".6096" layer="20" /> 
+<wire x1="-3.15" y1="-6.5461" x2="-3.15" y2="-5.4539" width=".6096" layer="46" /> 
+<wire x1="10.35" y1="-6.5461" x2="10.35" y2="-5.4539" width=".6096" layer="46" /> 
 <text x=".3288" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Name</text>
 <text x="1.8712" y="-.635" size="1.27" layer="27" ratio="6" rot="R0">&gt;Value</text>
 </package>
